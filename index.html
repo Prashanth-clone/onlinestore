@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Fashion Hub</div>
+        <nav class="nav">
+            <a href="#">Men</a>
+            <a href="#">Women</a>
+            <a href="#">Kids</a>
+            <a href="#">Sale</a>
+        </nav>
+        <div class="cart-icon" id="cartBtn">
+            <svg viewBox="0 0 24 24"><path d="M7 4h-2l-3 9v2h2a3 3 0 0 0 6 0h6a3 3 0 0 0 6 0h2v-2l-3-9h-2m-12 2h10l2.25 7h-14.5l2.25-7m5 13a2 2 0 1 1-4 0 2 2 0 0 1 4 0m8 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0"/></svg>
+            <span class="cart-count" id="cartCount">0</span>
+        </div>
+    </header>
+
+    <main class="main">
+        <aside class="filters">
+            <h2>Filters</h2>
+            <div class="filter-group">
+                <label>Category</label>
+                <select id="categoryFilter">
+                    <option value="all">All</option>
+                    <option value="men">Men</option>
+                    <option value="women">Women</option>
+                    <option value="kids">Kids</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Price</label>
+                <input type="range" id="priceFilter" min="0" max="2000" step="50">
+                <span id="priceValue">₹2000</span>
+            </div>
+        </aside>
+
+        <section class="product-grid" id="productGrid"></section>
+    </main>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <h2>Your Cart</h2>
+            <ul id="cartItems"></ul>
+            <div class="cart-total">Total: ₹<span id="cartTotal">0</span></div>
+            <button id="checkoutBtn">Checkout</button>
+            <button id="closeCartBtn">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
